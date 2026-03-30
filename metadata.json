@@ -1,0 +1,5 @@
+{
+  "name": "TEMPMAIL FAREL",
+  "description": "A fast, secure, and persistent temporary email service using the 1secmail API.",
+  "requestFramePermissions": []
+}
